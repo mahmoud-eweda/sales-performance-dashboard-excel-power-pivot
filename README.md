@@ -64,18 +64,19 @@ The goal is to turn raw, messy order data into a decision-ready dashboard that t
 
 ```
 sales-performance-dashboard-excel-power-pivot/
-├── README.md                         # Project documentation (this file)
-├── Orders.xlsx                       # STAGE 1: Power Query workbook. Consolidates the 12 monthly
-│                                     #   Orders CSV files and holds the cleaning/transformation
-│                                     #   steps for Orders, Customers, Products and Date
-├── PowerPivot.xlsx                   # STAGES 2-4: Power Pivot data model (star schema), DAX
-│                                     #   measures, pivot tables and the interactive dashboard
+├── README.md                 # Project documentation (this file)
+├── DATA_DICTIONARY.md        # Column definitions and relationships for the data model
+├── Orders.xlsx               # STAGE 1: Power Query workbook. Consolidates the 12 monthly
+│                             #   Orders CSV files and holds the cleaning/transformation
+│                             #   steps for Orders, Customers, Products and Date
+├── PowerPivot.xlsx           # STAGES 2-4: Power Pivot data model (star schema), DAX
+│                             #   measures, pivot tables and the interactive dashboard
 ├── power_query/
-│   └── sales_dashboard_queries.txt   # All applied steps (M code) for the 4 queries, in plain text
+│   └── sales_dashboard_queries.txt # All applied steps (M code) for the 4 queries, in plain text
 └── images/
-    ├── dashboard.png                 # Final dashboard screenshot
-    ├── star_schema.png               # Power Pivot star schema (model diagram)
-    └── pivot_tables.png              # Pivot tables that feed the dashboard charts
+    ├── dashboard.png         # Final dashboard screenshot
+    ├── star_schema.png       # Power Pivot star schema (model diagram)
+    └── pivot_tables.png      # Pivot tables that feed the dashboard charts
 ```
 
 ### Which workbook does what?
